@@ -27,5 +27,4 @@ The recommendation module uses a hybrid approach:
 
 ## Demo accounts
 - User: afiq@student.edu / 123
-- User: nurain@student.edu / 123
 - Admin: admin@sportease.edu / admin123
