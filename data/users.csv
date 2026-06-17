@@ -1,0 +1,4 @@
+user_id,name,email,password,role,preferred_sport,skill_level,budget
+U001,Afiq,afiq@student.edu,123,user,Badminton,Beginner,Low
+U002,Nurain,nurain@student.edu,123,user,Fitness,Beginner,Low
+U003,Admin,admin@sportease.edu,admin123,admin,Any,Advanced,Low

@@ -1,0 +1,13 @@
+equipment_id,name,sport_type,category,size,condition,price_category,status,quantity,description
+E001,Badminton Racket,Badminton,Racket,Standard,Good,Low,Available,8,Lightweight racket suitable for beginners and casual games
+E002,Shuttlecock Set,Badminton,Accessory,Standard,Good,Low,Available,20,Set of shuttlecocks for badminton practice
+E003,Football,Football,Ball,Size 5,Good,Low,Available,6,Outdoor football for field training
+E004,Basketball,Basketball,Ball,Size 7,Good,Low,Available,5,Standard basketball for indoor and outdoor use
+E005,Volleyball,Volleyball,Ball,Standard,Good,Low,Available,4,Volleyball for team activities
+E006,Yoga Mat,Fitness,Mat,Standard,Good,Low,Available,10,Mat for stretching and flexibility exercise
+E007,Skipping Rope,Fitness,Training Tool,Adjustable,Good,Low,Available,12,Cardio training equipment suitable for beginners
+E008,Training Cones,Fitness,Training Tool,Small,Good,Low,Available,30,Cones for agility and sports training
+E009,Table Tennis Bat,Table Tennis,Bat,Standard,Good,Low,Available,6,Bat for table tennis activity
+E010,Netball,Netball,Ball,Standard,Maintenance,Low,Maintenance,2,Netball currently under maintenance
+E011,Futsal Ball,Futsal,Ball,Size 4,Good,Low,Available,5,Futsal ball for indoor court
+E012,Resistance Band,Fitness,Training Tool,Light,Good,Low,Available,15,Resistance band for strength and rehabilitation exercise
